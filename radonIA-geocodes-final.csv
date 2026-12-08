@@ -1,0 +1,275 @@
+Type,CITY,STATE,ZIP,COUNTY,FIPS,lat,lon
+Measure,Ames,IA,50014,Story,19169,42.046724,-93.69462
+Measure,Centerville,IA,52544,Appanoose,19007,40.706642,-92.912272
+Measure,Steamboat Rock,IA,50672,Hardin,19083,42.42604,-93.071556
+Measure,Pella,IA,50219,Marion,19125,41.420701,-92.896694
+Measure,Fairfiels,IA,52556,Jefferson,19101,41.024219,-91.927519
+Measure,Anamosa,IA,52205,Johnson,19103,42.116219,-91.289568
+Measure,Dubuque,IA,52003,Dubuque,19061,42.430701,-90.669682
+Measure,Prairie City,IA,50228,Polk,19153,41.568861,-93.245318
+Measure,Raymond,IA,50677,Bremer,19017,42.766686,-92.43976
+Measure,Sioux Center,IA,51250,Buena Vista,19021,43.090933,-96.205811
+Measure,Nashua,IA,50658,Chickasaw,19037,42.950432,-92.538095
+Measure,Burlington,IA,52601,Des Moines,19057,40.85605,-91.129751
+Measure,Ankeny,IA,50023,Polk,19153,41.726631,-93.630839
+Measure,Dubuque,IA,52003,Dubuque,19061,42.430701,-90.669682
+Measure,Hiawatha,IA,52233,Linn,19113,42.04922,-91.687328
+Measure,Hiawatha,IA,52233,Linn,19113,42.04922,-91.687328
+Measure,Muscatine,IA,52761,Muscatine,19139,41.439931,-91.064259
+Measure,Clive,IA,50325,Polk,19153,41.613586,-93.799124
+Measure,Milford,IA,51351,Dickinson,19059,43.315064,-95.183646
+Measure,Boone,IA,50036,Polk,19153,42.085446,-93.849635
+Measure,Indianola,IA,50125,Warren,19181,41.335185,-93.584634
+Measure,Sherrill,IA,52073,Dubuque,19061,42.618868,-90.821643
+Measure,Iowa Falls,IA,50126,Dallas,19049,42.510523,-93.255315
+Measure,Riverside,IA,52327,Cedar,19031,41.477136,-91.582989
+Measure,Burlington,IA,52601,Des Moines,19057,40.85605,-91.129751
+Measure,Mason City,IA,50401,Cerro Gordo,19033,43.154082,-93.199836
+Measure,Waterloo,IA,50704,Black Hawk,19013,42.49,-92.34
+Measure,Peosta,IA,52068,Delaware,19055,42.423804,-90.811257
+Measure,Coralville,IA,52241,Johnson,19103,41.697221,-91.597452
+Measure,Neveda,IA,50201,Dallas,19049,42.033498,-93.444377
+Measure,Iowa City,IA,52246,Johnson,19103,41.648386,-91.596793
+Measure,Dubuque,IA,52001,Dubuque,19061,42.548323,-90.69367
+Measure,Dubuque,IA,52001,Dubuque,19061,42.548323,-90.69367
+Measure,Pleasant Valley,IA,52767,Clinton,19045,41.573826,-90.424992
+Measure,Waukee,IA,50263,Dallas,19049,41.604176,-93.879689
+Measure,Waverly,IA,50677,Bremer,19017,42.766686,-92.43976
+Measure,Albia,IA,52531,Monroe,19135,41.025726,-92.819758
+Measure,Polk City,IA,51401,Carroll,19027,42.06492,-94.870021
+Measure,Polk City,IA,51401,Carroll,19027,42.06492,-94.870021
+Measure,Polk City,IA,51401,Carroll,19027,42.06492,-94.870021
+Measure,Polk City,IA,51401,Carroll,19027,42.06492,-94.870021
+Measure,Ankeny,IA,50023,Polk,19153,41.726631,-93.630839
+Measure,Cresco,IA,52136,Winneshiek,19191,43.371394,-92.112398
+Measure,Kalona,IA,52247,Johnson,19103,41.518674,-91.72329
+Measure,Keokuk,IA,52632,Lee,19111,40.431939,-91.444612
+Measure,Liscomb,IA,50148,Marshall,19127,42.181458,-92.995665
+Measure,Kalona,IA,52247,Johnson,19103,41.518674,-91.72329
+Measure,Coralville,IA,52241,Johnson,19103,41.697221,-91.597452
+Measure,Muscatine,IA,52761,Muscatine,19139,41.439931,-91.064259
+Measure,Mason City,IA,50401,Cerro Gordo,19033,43.154082,-93.199836
+Measure,Mason City,IA,50401,Cerro Gordo,19033,43.154082,-93.199836
+Measure,Elk Horn,IA,51531,Pottawattamie,19155,41.5875,-95.088386
+Measure,Mount Pleasant,IA,52816,Scott,19163,40.969242,-91.55542
+Measure,Adel,IA,50003,Adair,19001,41.611473,-94.043043
+Measure,Hiawatha,IA,52233,Linn,19113,42.04922,-91.687328
+Measure,Marion,IA,52302,Linn,19113,42.065415,-91.560853
+Measure,Norwalk,IA,50211,Dallas,19049,41.455167,-93.705815
+Measure,Norwalk,IA,50211,Dallas,19049,41.455167,-93.705815
+Measure,Norwalk,IA,50211,Dallas,19049,41.455167,-93.705815
+Measure,Washington,IA,52353,Washington,19183,41.298834,-91.715643
+Measure,Waterloo,IA,50702,Black Hawk,19013,42.461502,-92.313745
+Measure,Ames,IA,50010,Story,19169,42.030826,-93.5883
+Measure,Sioux City,IA,51106,Woodbury,19193,42.463175,-96.312909
+Measure,Iowa City,IA,52245,Johnson,19103,41.672878,-91.512105
+Measure,Iowa City,IA,52245,Johnson,19103,41.672878,-91.512105
+Measure,Decorah,IA,52101,Winneshiek,19191,43.366329,-91.772937
+Measure,Davenport,IA,52722,Scott,19163,41.570155,-90.470122
+Measure,Des Moines,IA,50310,Polk,19153,41.627582,-93.67266
+Measure,Cambridge,IA,50046,Dallas,19049,41.88822,-93.51858
+Measure,Solon,IA,52333,Johnson,19103,41.80367,-91.487121
+Measure,Cedar Falls,IA,50613,Black Hawk,19013,42.531411,-92.485861
+Measure,Cedar Falls,IA,50613,Black Hawk,19013,42.531411,-92.485861
+Measure,Cedar Falls,IA,50613,Black Hawk,19013,42.531411,-92.485861
+Measure,Amana,IA,52233,Linn,19113,42.04922,-91.687328
+Measure,Amana,IA,52203,Johnson,19103,41.813857,-91.89159
+Measure,Bettendorf,IA,52722,Scott,19163,41.570155,-90.470122
+Measure,Ames,IA,50010,Story,19169,42.030826,-93.5883
+Measure,Fremont,IA,52561,Wapello,19179,41.220289,-92.452261
+Measure,Bettendorf,IA,52722,Scott,19163,41.570155,-90.470122
+Measure,Marion,IA,52302,Linn,19113,42.065415,-91.560853
+Measure,Waterloo,IA,50701,Black Hawk,19013,42.417552,-92.344572
+Measure,Burlington,IA,52601,Des Moines,19057,40.85605,-91.129751
+Measure,Burlington,IA,52601,Des Moines,19057,40.85605,-91.129751
+Measure,Solon,IA,52333,Johnson,19103,41.80367,-91.487121
+Measure,Cedar Rapids,IA,52405,Linn,19113,41.983395,-91.746151
+Measure,Cedar Rapids,IA,52405,Linn,19113,41.983395,-91.746151
+Measure,Anamosa,IA,52205,Johnson,19103,42.116219,-91.289568
+Measure,Elgin,IA,52141,Fayette,19065,42.931188,-91.640929
+Measure,Sioux City,IA,51102,Woodbury,19193,42.4999,-96.39999
+Measure,Sioux City,IA,51102,Woodbury,19193,42.4999,-96.39999
+Measure,Sioux City,IA,51102,Woodbury,19193,42.4999,-96.39999
+Measure,Marcus,IA,51035,Cherokee,19035,42.780788,-95.800528
+Measure,Wes Des Moines,IA,50266,Dallas,19049,41.562678,-93.814626
+Measure,Esterville,IA,51334,Emmet,19063,43.403986,-94.803653
+Measure,North Liberty,IA,52317,Linn,19113,41.767111,-91.634497
+Measure,Iowa City,IA,52246,Johnson,19103,41.648386,-91.596793
+Measure,Waterloo,IA,50701,Black Hawk,19013,42.417552,-92.344572
+Measure,Malcom,IA,50157,Poweshiek,19157,41.740075,-92.563309
+Measure,Iowa City,IA,52246,Johnson,19103,41.648386,-91.596793
+Measure,Iowa City,IA,52246,Johnson,19103,41.648386,-91.596793
+Measure,Iowa City,IA,52246,Johnson,19103,41.648386,-91.596793
+Measure,Iowa City,IA,52246,Johnson,19103,41.648386,-91.596793
+Measure,Iowa City,IA,52246,Johnson,19103,41.648386,-91.596793
+Measure,Davenport,IA,52806,Scott,19163,41.589169,-90.625469
+Measure,Bettendorf,IA,52722,Scott,19163,41.570155,-90.470122
+Measure,Walker,IA,52352,Linn,19113,42.28913,-91.777966
+Measure,Mount Pleasant,IA,52641,Lee,19111,40.98772,-91.590166
+Measure,Bettendorf,IA,52722,Scott,19163,41.570155,-90.470122
+Measure,Davenport,IA,52807,Scott,19163,41.610645,-90.516298
+Measure,Asbury,IA,52002,Dubuque,19061,42.524766,-90.771903
+Measure,Panora,IA,50216,Dallas,19049,41.697256,-94.354815
+Measure,Panora,IA,50216,Dallas,19049,41.697256,-94.354815
+Measure,Story City,IA,50248,Jasper,19099,42.191221,-93.614392
+Measure,Des Moines,IA,50313,Polk,19153,41.656895,-93.62454
+Measure,Des Moines,IA,50313,Polk,19153,41.656895,-93.62454
+Measure,Des Moines,IA,50313,Polk,19153,41.656895,-93.62454
+Measure,Johnston,IA,50131,Dallas,19049,41.696757,-93.720808
+Measure,Des Moines,IA,50309,Polk,19153,41.584192,-93.621998
+Measure,Maquoketa,IA,52060,Dubuque,19061,42.101196,-90.680278
+Measure,Raymond,IA,50667,Black Hawk,19013,42.470015,-92.225558
+Measure,Waterloo,IA,50701,Black Hawk,19013,42.417552,-92.344572
+Measure,Waterloo,IA,50701,Dallas,19049,42.417552,-92.344572
+Measure,Johnston,IA,50131,Linn,19113,41.696757,-93.720808
+Measure,Cedar Rapids,IA,52402,Linn,19113,42.023172,-91.659613
+Measure,Cedar Rapids,IA,52402,Polk,19153,42.023172,-91.659613
+Measure,Des Moines,IA,50313,Polk,19153,41.656895,-93.62454
+Measure,Des Moines,IA,50313,Jefferson,19101,41.656895,-93.62454
+Measure,Fairfield,IA,52556,Linn,19113,41.024219,-91.927519
+Measure,Toledo,IA,52342,Linn,19113,42.043495,-92.558548
+Measure,Cedar Rapids,IA,52402,Linn,19113,42.023172,-91.659613
+Measure,Cedar Rapids,IA,52410,Polk,19153,41.98,-91.66
+Measure,Ankeny,IA,50023,Polk,19153,41.726631,-93.630839
+Measure,Ankeny,IA,50023,Polk,19153,41.726631,-93.630839
+Measure,Ankeny,IA,50023,Polk,19153,41.726631,-93.630839
+Measure,Ankeny,IA,50021,Linn,19113,41.724292,-93.565308
+Measure,Marion,IA,52302,Dubuque,19061,42.065415,-91.560853
+Measure,Sabula,IA,52070,Winneshiek,19191,42.084381,-90.208468
+Measure,Decorah,IA,52101,Stephenson,17177,43.366329,-91.772937
+Measure,Bettendorf,IA,52722,Dallas,19049,41.570155,-90.470122
+Measure,Johnston,IA,50131,Dallas,19049,41.696757,-93.720808
+Measure,Johnston,IA,50131,Dallas,19049,41.696757,-93.720808
+Measure,Johnston,IA,50131,Clinton,19045,41.696757,-93.720808
+Measure,Le Claire,IA,52753,Peoria,17143,41.628548,-90.385928
+Measure,Brandon,IA,52210,Winneshiek,19191,42.334017,-91.992953
+Measure,Decorah,IA,52101,Bremer,19017,43.366329,-91.772937
+Measure,Waverly,IA,50677,Polk,19153,42.766686,-92.43976
+Measure,Urbandale,IA,50323,Polk,19153,41.635557,-93.818504
+Measure,Urbandale,IA,50323,Johnson,19103,41.635557,-93.818504
+Measure,Coralville,IA,52241,,19103,41.697221,-91.597452
+Measure,Orion,IL,61273,Rock Island,17161,41.364242,-90.399093
+Measure,Nauvoo,IL,62354,Hancock,19081,40.517396,-91.342092
+Measure,Milan,IL,61264,Rock Island,17161,41.402799,-90.595864
+Measure,Chicago,IL,60611,Cook,17031,41.894742,-87.615073
+Measure,Chicago,IL,60611,Cook,17031,41.894742,-87.615073
+Measure,Chicago,IL,60601,Cook,17031,41.885155,-87.621512
+Measure,Chicago,IL,60601,Cook,17031,41.885155,-87.621512
+Measure,Geneseo,IL,61254,Mercer,17131,41.467229,-90.149632
+Measure,East Dubuque,IL,61025,DuPage,17043,42.471378,-90.555965
+Measure,Westmont,IL,60559,Scott,19163,41.794371,-87.97286
+Measure,Moline,IL,61625,Rock Island,17161,40.697698,-89.614572
+Measure,Moline,IL,61265,Linn,19113,41.480697,-90.487167
+Measure,Bloomington,MN,55438,Hennepin,27053,44.823123,-93.386125
+Measure,Kansas City,MO,64168,Platte,31141,39.18,-94.61
+Measure,Kansas City,MO,64108,Jackson,19097,39.084895,-94.58647
+Measure,Kansas City,MO,64108,Jackson,19097,39.084895,-94.58647
+Measure,Omaha,NE,68137,Sarpy,31153,41.205413,-96.118831
+Measure,Omaha,NE,68137,Sarpy,31153,41.205413,-96.118831
+Measure,Omaha,NE,68137,Sarpy,31153,41.205413,-96.118831
+Measure,Omaha,NE,68112,Douglas,31055,41.384177,-95.966427
+Measure,Omaha,NE,68144,Douglas,31055,41.234983,-96.11845
+Measure,Omaha,NE,68144,Douglas,31055,41.234983,-96.11845
+Measure,Omaha,NE,68144,Douglas,31055,41.234983,-96.11845
+Measure,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Measure,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Measure,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Measure,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Measure,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Measure,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Measure,Louisville,NE,68037,Sarpy,31153,40.983506,-96.130047
+Measure,Elkhorn,NE,68022,Douglas,31055,41.277413,-96.248977
+Measure,Omaha,NE,68134,Douglas,31055,41.296304,-96.050687
+Measure,Eatontown,NJ,07724,Monmouth,34025,40.298625,-74.074178
+Measure,Eatontown,NJ,07724,Harris,48201,40.298625,-74.074178
+Measure,Moncks Corner,SC,29461,Berkeley,45015,33.170981,-80.008578
+Measure,Hudson,SD,57034,Clay,19041,43.120164,-96.538284
+Measure,Sioux Falls,SD,57110,Minnehaha,46099,43.54441,-96.637843
+Mitigation,West Des Moines,IA,50265,Polk,19153,41.542743,-93.751089
+Mitigation,West Des Moines,IA,50265,Polk,19153,41.542743,-93.751089
+Mitigation,Grinnell,IA,50112,Poweshiek,19157,41.7334,-92.712678
+Mitigation,Waverly,IA,50677,Bremer,19017,42.766686,-92.43976
+Mitigation,Marion,IA,52302,Linn,19113,42.065415,-91.560853
+Mitigation,Durango,IA,52039,Dubuque,19061,42.538097,-90.857411
+Mitigation,Burlington,IA,52601,Des Moines,19057,40.85605,-91.129751
+Mitigation,Bettendorf,IA,52722,Scott,19163,41.570155,-90.470122
+Mitigation,Keokuk,IA,52632,Lee,19111,40.431939,-91.444612
+Mitigation,Rockwell,IA,50469,Worth,19195,42.999343,-93.197104
+Mitigation,Le Mars,IA,51031,Plymouth,19149,42.80324,-96.186428
+Mitigation,Kalona,IA,52247,Johnson,19103,41.518674,-91.72329
+Mitigation,Coralville,IA,52241,Johnson,19103,41.697221,-91.597452
+Mitigation,Davenport,IA,52804,Scott,19163,41.532477,-90.681245
+Mitigation,Toledo,IA,52342,Linn,19113,42.043495,-92.558548
+Mitigation,Panora,IA,50216,Dallas,19049,41.697256,-94.354815
+Mitigation,Fairfield,IA,52556,Jefferson,19101,41.024219,-91.927519
+Mitigation,Milford,IA,51351,Dickinson,19059,43.315064,-95.183646
+Mitigation,Des Moines,IA,50313,Polk,19153,41.656895,-93.62454
+Mitigation,Sioux City,IA,51106,Woodbury,19193,42.463175,-96.312909
+Mitigation,Dubuque,IA,52003,Dubuque,19061,42.430701,-90.669682
+Mitigation,Des Moines,IA,50313,Polk,19153,41.656895,-93.62454
+Mitigation,Polk City,IA,50035,Polk,19153,41.723893,-93.45792
+Mitigation,Elgin,IA,52141,Fayette,19065,42.931188,-91.640929
+Mitigation,Polk City,IA,50035,Polk,19153,41.723893,-93.45792
+Mitigation,Bettendorf,IA,52722,Scott,19163,41.570155,-90.470122
+Mitigation,Aurora,IA,50607,Black Hawk,19013,42.602699,-91.749049
+Mitigation,Mason City,IA,50401,Cerro Gordo,19033,43.154082,-93.199836
+Mitigation,Mason City,IA,50401,Cerro Gordo,19033,43.154082,-93.199836
+Mitigation,Sioux City,IA,51109,Woodbury,19193,42.610335,-96.469977
+Mitigation,Ames,IA,50010,Story,19169,42.030826,-93.5883
+Mitigation,Sherrill,IA,52073,Dubuque,19061,42.618868,-90.821643
+Mitigation,Anamosa,IA,52205,Johnson,19103,42.116219,-91.289568
+Mitigation,Cedar Rapids,IA,52402,Linn,19113,42.023172,-91.659613
+Mitigation,Lone Tree,IA,52755,Jackson,19097,41.479344,-91.434347
+Mitigation,Cresco,IA,52136,Winneshiek,19191,43.371394,-92.112398
+Mitigation,Marcus,IA,51035,Cherokee,19035,42.780788,-95.800528
+Mitigation,Aplington,IA,50604,Black Hawk,19013,42.601831,-92.896477
+Mitigation,Tiffin,IA,52340,Jones,19105,41.705564,-91.676678
+Mitigation,Pairie City,IA,50228,Polk,19153,41.568861,-93.245318
+Mitigation,Decorah,IA,52101,Winneshiek,19191,43.366329,-91.772937
+Mitigation,Bettendorf,IA,52722,Scott,19163,41.570155,-90.470122
+Mitigation,Brandon,IA,52210,Linn,19113,42.334017,-91.992953
+Mitigation,Omaha,IA,68134,Douglas,31055,41.296304,-96.050687
+Mitigation,Janesville,IA,50647,Black Hawk,19013,42.650931,-92.49703
+Mitigation,Kalona,IA,52247,Johnson,19103,41.518674,-91.72329
+Mitigation,Davenport,IA,52806,Scott,19163,41.589169,-90.625469
+Mitigation,Burlington,IA,52601,Des Moines,19057,40.85605,-91.129751
+Mitigation,Hartford,IA,50118,Greene,19073,41.459792,-93.378688
+Mitigation,Iowa City,IA,52240,Johnson,19103,41.630753,-91.498781
+Mitigation,Shellsburg,IA,52332,Linn,19113,42.098053,-91.887293
+Mitigation,Rock Valley,IA,51247,Osceola,19143,43.193752,-96.338127
+Mitigation,Polk City,IA,50035,Polk,19153,41.723893,-93.45792
+Mitigation,Estherville,IA,51334,Emmet,19063,43.403986,-94.803653
+Mitigation,Sioux City,IA,51106,Woodbury,19193,42.463175,-96.312909
+Mitigation,Lamoni,IA,50140,Madison,19121,40.634105,-93.993343
+Mitigation,Washington,IA,52353,Washington,19183,41.298834,-91.715643
+Mitigation,Denver,IA,50622,Bremer,19017,42.673622,-92.333317
+Mitigation,Waterloo,IA,50701,Black Hawk,19013,42.417552,-92.344572
+Mitigation,Dubuque,IA,52003,Dubuque,19061,42.430701,-90.669682
+Mitigation,Indianola,IA,50125,Warren,19181,41.335185,-93.584634
+Mitigation,Des Moines,IA,50310,Polk,19153,41.627582,-93.67266
+Mitigation,Amana,IA,52203,Johnson,19103,41.813857,-91.89159
+Mitigation,Davenport,IA,52807,Scott,19163,41.610645,-90.516298
+Mitigation,Ankeny,IA,50023,Polk,19153,41.726631,-93.630839
+Mitigation,Iowa Falls,IA,50126,Dallas,19049,42.510523,-93.255315
+Mitigation,Pella,IA,50219,Marion,19125,41.420701,-92.896694
+Mitigation,Lake Park,IA,51347,Clay,19041,43.422425,-95.318451
+Mitigation,Ankeny,IA,50021,Polk,19153,41.724292,-93.565308
+Mitigation,Anamosa,IA,52205,Johnson,19103,42.116219,-91.289568
+Mitigation,Tiffin,IA,52340,Jones,19105,41.705564,-91.676678
+Mitigation,Davenport,IA,52806,Scott,19163,41.589169,-90.625469
+Mitigation,Ames,IA,50014,Story,19169,42.046724,-93.69462
+Mitigation,Tarkio,MO,64491,Nodaway,29147,40.446045,-95.358054
+Mitigation,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Mitigation,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Mitigation,La Vista,NE,68128,Sarpy,31153,41.178452,-96.07087
+Mitigation,Omaha,NE,68144,Douglas,31055,41.234983,-96.11845
+Mitigation,Omaha,NE,68134,Douglas,31055,41.296304,-96.050687
+Mitigation,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Mitigation,Louisville,NE,68037,Sarpy,31153,40.983506,-96.130047
+Mitigation,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Mitigation,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Mitigation,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Mitigation,Omaha,NE,68154,Douglas,31055,41.265517,-96.114976
+Mitigation,Sioux Falls,SD,57105,Minnehaha,46099,43.520296,-96.735607
+Mitigation,New Berlin,WI,68134,Douglas,31055,41.296304,-96.050687
+Mitigation,New Berlin,WI,68134,Douglas,31055,41.296304,-96.050687
